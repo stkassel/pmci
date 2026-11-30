@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-29",
-  "fetched_at": "2026-11-29T13:51:13.421333Z",
+  "updated": "2026-11-30",
+  "fetched_at": "2026-11-30T16:19:38.015853Z",
   "live_count": 16,
   "total_count": 21,
-  "wti_price": 83.08,
+  "wti_price": 83.94,
   "brent_price": null,
   "lme_zinc": 3565,
   "lme_copper": 12330,
@@ -15,25 +15,25 @@
   },
   "commodities": {
     "1": {
-      "price": 4048.91,
+      "price": 4071.02,
       "name": "Epoxy Resin (DGEBA)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "2": {
-      "price": 3191.49,
+      "price": 3208.92,
       "name": "Polyurethane Polyol",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "3": {
-      "price": 2630.32,
+      "price": 2637.98,
       "name": "Alkyd Resin (long oil)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "4": {
-      "price": 3429.66,
+      "price": 3448.4,
       "name": "Acrylic Copolymer (SPC)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
@@ -45,7 +45,7 @@
       "live": false
     },
     "6": {
-      "price": 2973.86,
+      "price": 2993.23,
       "name": "Titanium Dioxide (rutile)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
@@ -81,25 +81,25 @@
       "live": false
     },
     "12": {
-      "price": 1325.43,
+      "price": 1336.93,
       "name": "Xylene (mixed)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "13": {
-      "price": 1686.91,
+      "price": 1701.55,
       "name": "MEK",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "14": {
-      "price": 1714.72,
+      "price": 1729.6,
       "name": "Butyl Acetate",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "15": {
-      "price": 5121.27,
+      "price": 5151.92,
       "name": "Isocyanate Hardener (HDI)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
@@ -129,7 +129,7 @@
       "live": false
     },
     "20": {
-      "price": 127.82,
+      "price": 129.14,
       "name": "Industrial Energy",
       "source": "wti-energy(yahoo-finance)",
       "live": true
