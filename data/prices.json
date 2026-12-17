@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16",
-  "fetched_at": "2026-12-16T15:41:29.364978Z",
+  "updated": "2026-12-17",
+  "fetched_at": "2026-12-17T11:18:44.786927Z",
   "live_count": 16,
   "total_count": 21,
-  "wti_price": 77.83,
+  "wti_price": 79.47,
   "brent_price": null,
-  "lme_zinc": 3395,
-  "lme_copper": 11580,
+  "lme_zinc": 3425,
+  "lme_copper": 11700,
   "data_sources": {
     "primary": "commodities-api.com",
     "wti_source": "yahoo-finance",
@@ -15,25 +15,25 @@
   },
   "commodities": {
     "1": {
-      "price": 3913.9,
+      "price": 3956.08,
       "name": "Epoxy Resin (DGEBA)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "2": {
-      "price": 3085.08,
+      "price": 3118.32,
       "name": "Polyurethane Polyol",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "3": {
-      "price": 2583.53,
+      "price": 2598.15,
       "name": "Alkyd Resin (long oil)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "4": {
-      "price": 3315.31,
+      "price": 3351.03,
       "name": "Acrylic Copolymer (SPC)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
@@ -45,19 +45,19 @@
       "live": false
     },
     "6": {
-      "price": 2855.6,
+      "price": 2892.54,
       "name": "Titanium Dioxide (rutile)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "7": {
-      "price": 4413.5,
+      "price": 4452.5,
       "name": "Zinc Dust (fine)",
       "source": "lme-zinc(metals-dev)",
       "live": true
     },
     "8": {
-      "price": 14396.26,
+      "price": 14545.44,
       "name": "Cuprous Oxide (Cu2O)",
       "source": "lme-copper(metals-dev)",
       "live": true
@@ -69,7 +69,7 @@
       "live": false
     },
     "10": {
-      "price": 3001.18,
+      "price": 3027.7,
       "name": "Zinc Phosphate",
       "source": "lme-zinc(metals-dev)",
       "live": true
@@ -81,25 +81,25 @@
       "live": false
     },
     "12": {
-      "price": 1255.23,
+      "price": 1277.16,
       "name": "Xylene (mixed)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "13": {
-      "price": 1597.57,
+      "price": 1625.48,
       "name": "MEK",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "14": {
-      "price": 1623.9,
+      "price": 1652.27,
       "name": "Butyl Acetate",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
     },
     "15": {
-      "price": 4934.14,
+      "price": 4992.59,
       "name": "Isocyanate Hardener (HDI)",
       "source": "proxy:wti(yahoo-finance)",
       "live": true
@@ -111,7 +111,7 @@
       "live": false
     },
     "17": {
-      "price": 9776.97,
+      "price": 9806.45,
       "name": "Co-Biocides (Zineb/ZPT)",
       "source": "lme-zinc(metals-dev)",
       "live": true
@@ -129,7 +129,7 @@
       "live": false
     },
     "20": {
-      "price": 119.74,
+      "price": 122.26,
       "name": "Industrial Energy",
       "source": "wti-energy(yahoo-finance)",
       "live": true
