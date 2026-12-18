@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pmci-v1-20261217';
+const CACHE_NAME = 'pmci-v1-20261218';
 const ASSETS = [
   './',
   './index.html',
