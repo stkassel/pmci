@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-30",
-  "fetched_at": "2026-12-30T12:23:55.184496Z",
+  "updated": "2026-12-31",
+  "fetched_at": "2026-12-31T12:46:41.253842Z",
   "live_count": 6,
   "total_count": 21,
   "wti_price": null,
   "brent_price": null,
-  "lme_zinc": 3630,
-  "lme_copper": 11995,
+  "lme_zinc": 3624,
+  "lme_copper": 12016.5,
   "data_sources": {
     "primary": "commodities-api.com",
     "wti_source": "commodities-api",
@@ -51,13 +51,13 @@
       "live": false
     },
     "7": {
-      "price": 4719.0,
+      "price": 4711.2,
       "name": "Zinc Dust (fine)",
       "source": "lme-zinc(metals-dev)",
       "live": true
     },
     "8": {
-      "price": 14912.18,
+      "price": 14938.91,
       "name": "Cuprous Oxide (Cu2O)",
       "source": "lme-copper(metals-dev)",
       "live": true
@@ -69,7 +69,7 @@
       "live": false
     },
     "10": {
-      "price": 3208.92,
+      "price": 3203.62,
       "name": "Zinc Phosphate",
       "source": "lme-zinc(metals-dev)",
       "live": true
@@ -111,7 +111,7 @@
       "live": false
     },
     "17": {
-      "price": 10007.95,
+      "price": 10002.05,
       "name": "Co-Biocides (Zineb/ZPT)",
       "source": "lme-zinc(metals-dev)",
       "live": true
